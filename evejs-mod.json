@@ -1,0 +1,46 @@
+{
+  "author": {
+    "id": "au-mwxs4qg1v75i",
+    "keyId": "8596438f3c87",
+    "name": "神秘大肥鱼"
+  },
+  "category": "舰船",
+  "changelog": "",
+  "conflicts": [],
+  "delisted": false,
+  "description": "伊甸联合阵线委托大肥鱼研究所开发的掠夺舰，从雷裔级升级而来。",
+  "displayName": "镇星级掠夺舰",
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-zhenxing-class/releases/download/v1.0.12/evejs-zhenxing-class-1.0.12.zip"
+    }
+  ],
+  "evejsVersions": [
+    "261125.3",
+    "261126.2",
+    "261223.2",
+    "261223.x"
+  ],
+  "featured": false,
+  "highlights": [],
+  "history": [],
+  "id": "evejs-zhenxing-class",
+  "publishedAt": "2026-12-29",
+  "readme": [
+    "EDENCOM 掠夺舰「镇星级 / Starwarden」（typeID 990033），外观继承雷裔级并带 10 套涂装；配套装备 990034 镇星堡垒装备、990035 电弧弦投射器、990036 闪电 L（电弧弦弹药）、990037 改良型电弧弦调谐系统已并入大肥鱼武装库 2.5.2。1.0.6：新增私属属性 991129/991130 并把 3408/12856 加成链路改为引用私属属性，消除与雷裔/技能共享叠乘导致的 20250 m/s 与无人机 20 km（实机 5250 m/s、100 km）；装甲/护盾四系抗性按 SPEC 修正；恢复目标标记装置 8324 role bonus；54750–54754 五种大型电弧弦投射器实机适配通过（54750 已真实装配验证）；堡垒 990034 主动启停正常；冥王/巴哈 10 组铁骑图标正常。1.0.7：伊甸联战列舰操作每级大型电弧弦伤害加成 100%→50%（属性 3045=50），特有加成大型电弧弦伤害 200%→100%（991126=100），面板 infobubbles 同步；与武装库 2.5.3 联动 990035 伤害量 2.2 与 8037 isDefault=1。 1.0.8：伊甸联战列操作每级伤害 35%、射速 6%、爆炸半径 -12%；掠夺舰操作每级舰速 10%；特有大型电弧弦伤害 50%。大肥鱼闪电 L 四种伤害 500；990035/990036/990037 补衍生型 parent（54750/54777/54973）。镇星级 shipTreeGroupID 26→28 并在伊甸联合阵线树新增掠夺舰分支（code.ccp shim）"
+  ],
+  "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-zhenxing-class",
+  "requiresRestart": true,
+  "sha256": "4c2c70bd5e409158e4360c67f077abb105751ae87adc9444549f67f058e3918b",
+  "sizeBytes": 96672,
+  "tags": [
+    "舰船",
+    "掠夺舰",
+    "EDENCOM",
+    "镇星级",
+    "新船"
+  ],
+  "version": "1.0.12"
+}
